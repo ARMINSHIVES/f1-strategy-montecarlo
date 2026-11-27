@@ -1,0 +1,419 @@
+{
+ "n": 100000,
+ "seed": 1,
+ "n_prior_races": 80,
+ "state": {
+  "lap": 52,
+  "leader": "hamilton",
+  "ver_gap_to_ham": 11.90899999999965,
+  "ver_age": 16,
+  "ham_age": 38,
+  "f": -0.059470275341477925,
+  "k": 0.009961133325244467,
+  "sigma": 0.40529455714718327
+ },
+ "priors": {
+  "pit_loss": 22.01193314079576,
+  "sc_pit_ratio": 0.8075922722405608,
+  "sc_hazard": 0.006259711121671067,
+  "stint_sd": 0.4560610693922766,
+  "pass_beta": [
+   -2.5732203332807617,
+   1.9502296974195543,
+   0.5304439147812036
+  ]
+ },
+ "matrix_drawn": [
+  {
+   "ver_pit": true,
+   "ham_pit": true,
+   "ver_win": 0.14721,
+   "ham_win": 0.84104,
+   "ver_se": 0.0011204428405768854,
+   "ver_dist": [
+    0.1472,
+    0.7494,
+    0.0876,
+    0.0014,
+    0.0
+   ],
+   "ham_dist": [
+    0.841,
+    0.126,
+    0.0181,
+    0.0001,
+    0.0
+   ]
+  },
+  {
+   "ver_pit": true,
+   "ham_pit": false,
+   "ver_win": 0.26532,
+   "ham_win": 0.71087,
+   "ver_se": 0.0013961565012562166,
+   "ver_dist": [
+    0.2653,
+    0.6338,
+    0.0848,
+    0.0016,
+    0.0
+   ],
+   "ham_dist": [
+    0.7109,
+    0.229,
+    0.0454,
+    0.0001,
+    0.0
+   ]
+  },
+  {
+   "ver_pit": false,
+   "ham_pit": true,
+   "ver_win": 0.81378,
+   "ham_win": 0.17672,
+   "ver_se": 0.0012310244173045473,
+   "ver_dist": [
+    0.8138,
+    0.1598,
+    0.012,
+    0.0,
+    0.0
+   ],
+   "ham_dist": [
+    0.1767,
+    0.7314,
+    0.076,
+    0.0012,
+    0.0
+   ]
+  },
+  {
+   "ver_pit": false,
+   "ham_pit": false,
+   "ver_win": 0.22699,
+   "ham_win": 0.7513,
+   "ver_se": 0.0013246340622979616,
+   "ver_dist": [
+    0.227,
+    0.6876,
+    0.0702,
+    0.0007,
+    0.0
+   ],
+   "ham_dist": [
+    0.7513,
+    0.1959,
+    0.0381,
+    0.0001,
+    0.0
+   ]
+  }
+ ],
+ "matrix_real_length": [
+  {
+   "ver_pit": true,
+   "ham_pit": true,
+   "ver_win": 0.1573,
+   "ham_win": 0.83481,
+   "ver_se": 0.0011513327494690664,
+   "ver_dist": [
+    0.1573,
+    0.7452,
+    0.0808,
+    0.0018,
+    0.0
+   ],
+   "ham_dist": [
+    0.8348,
+    0.1334,
+    0.0168,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "ver_pit": true,
+   "ham_pit": false,
+   "ver_win": 0.27603,
+   "ham_win": 0.70818,
+   "ver_se": 0.0014136387059641511,
+   "ver_dist": [
+    0.276,
+    0.6268,
+    0.0802,
+    0.002,
+    0.0
+   ],
+   "ham_dist": [
+    0.7082,
+    0.2381,
+    0.0387,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "ver_pit": false,
+   "ham_pit": true,
+   "ver_win": 0.81388,
+   "ham_win": 0.17994,
+   "ver_se": 0.0012307694568845947,
+   "ver_dist": [
+    0.8139,
+    0.1593,
+    0.0118,
+    0.0,
+    0.0
+   ],
+   "ham_dist": [
+    0.1799,
+    0.7335,
+    0.0704,
+    0.0011,
+    0.0
+   ]
+  },
+  {
+   "ver_pit": false,
+   "ham_pit": false,
+   "ver_win": 0.22914,
+   "ham_win": 0.75667,
+   "ver_se": 0.0013290404824534128,
+   "ver_dist": [
+    0.2291,
+    0.6867,
+    0.0683,
+    0.0009,
+    0.0
+   ],
+   "ham_dist": [
+    0.7567,
+    0.196,
+    0.0323,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "sensitivity_k": [
+  {
+   "k": 0.009961133325244467,
+   "ver_win_pit": 0.27603,
+   "ver_win_stay": 0.22914
+  },
+  {
+   "k": 0.027,
+   "ver_win_pit": 0.51958,
+   "ver_win_stay": 0.36733
+  },
+  {
+   "k": 0.05,
+   "ver_win_pit": 0.78552,
+   "ver_win_stay": 0.5381
+  },
+  {
+   "k": 0.08,
+   "ver_win_pit": 0.89216,
+   "ver_win_stay": 0.57351
+  }
+ ],
+ "sweep": [
+  {
+   "lap": 44,
+   "driver": "max_verstappen",
+   "win_pit": 0.06498,
+   "win_stay": 0.31245,
+   "se": 0.0014656909548059578
+  },
+  {
+   "lap": 44,
+   "driver": "hamilton",
+   "win_pit": 0.15342,
+   "win_stay": 0.69402,
+   "se": 0.0014572447961821652
+  },
+  {
+   "lap": 45,
+   "driver": "max_verstappen",
+   "win_pit": 0.05982,
+   "win_stay": 0.26288,
+   "se": 0.0013920276778857524
+  },
+  {
+   "lap": 45,
+   "driver": "hamilton",
+   "win_pit": 0.1527,
+   "win_stay": 0.74545,
+   "se": 0.0013775133302440308
+  },
+  {
+   "lap": 46,
+   "driver": "max_verstappen",
+   "win_pit": 0.05632,
+   "win_stay": 0.24114,
+   "se": 0.0013527435100565072
+  },
+  {
+   "lap": 46,
+   "driver": "hamilton",
+   "win_pit": 0.1478,
+   "win_stay": 0.77004,
+   "se": 0.0013307080761759886
+  },
+  {
+   "lap": 47,
+   "driver": "max_verstappen",
+   "win_pit": 0.05139,
+   "win_stay": 0.2218,
+   "se": 0.0013137913076284224
+  },
+  {
+   "lap": 47,
+   "driver": "hamilton",
+   "win_pit": 0.14441,
+   "win_stay": 0.79036,
+   "se": 0.0012872104350105309
+  },
+  {
+   "lap": 48,
+   "driver": "max_verstappen",
+   "win_pit": 0.04768,
+   "win_stay": 0.20531,
+   "se": 0.0012773323917446078
+  },
+  {
+   "lap": 48,
+   "driver": "hamilton",
+   "win_pit": 0.12728,
+   "win_stay": 0.80772,
+   "se": 0.0012462279149497496
+  },
+  {
+   "lap": 49,
+   "driver": "max_verstappen",
+   "win_pit": 0.04291,
+   "win_stay": 0.18739,
+   "se": 0.0012339975198516406
+  },
+  {
+   "lap": 49,
+   "driver": "hamilton",
+   "win_pit": 0.11235,
+   "win_stay": 0.82635,
+   "se": 0.0011978968131688137
+  },
+  {
+   "lap": 50,
+   "driver": "max_verstappen",
+   "win_pit": 0.03655,
+   "win_stay": 0.16759,
+   "se": 0.0011811163867290978
+  },
+  {
+   "lap": 50,
+   "driver": "hamilton",
+   "win_pit": 0.10194,
+   "win_stay": 0.84691,
+   "se": 0.001138654696999929
+  },
+  {
+   "lap": 51,
+   "driver": "max_verstappen",
+   "win_pit": 0.03062,
+   "win_stay": 0.14669,
+   "se": 0.0011188031279005257
+  },
+  {
+   "lap": 51,
+   "driver": "hamilton",
+   "win_pit": 0.09191,
+   "win_stay": 0.86848,
+   "se": 0.0010687492203505927
+  },
+  {
+   "lap": 52,
+   "driver": "max_verstappen",
+   "win_pit": 0.0244,
+   "win_stay": 0.12566,
+   "se": 0.0010481868363989312
+  },
+  {
+   "lap": 52,
+   "driver": "hamilton",
+   "win_pit": 0.08243,
+   "win_stay": 0.89008,
+   "se": 0.0009891288773461223
+  },
+  {
+   "lap": 53,
+   "driver": "max_verstappen",
+   "win_pit": 0.35463,
+   "win_stay": 0.46665,
+   "se": 0.0015776177531328683
+  },
+  {
+   "lap": 53,
+   "driver": "hamilton",
+   "win_pit": 0.47933,
+   "win_stay": 0.50132,
+   "se": 0.001581133320121994
+  },
+  {
+   "lap": 54,
+   "driver": "max_verstappen",
+   "win_pit": 0.33591,
+   "win_stay": 0.58895,
+   "se": 0.00155591740622695
+  },
+  {
+   "lap": 54,
+   "driver": "hamilton",
+   "win_pit": 0.23365,
+   "win_stay": 0.43901,
+   "se": 0.0015693317683014003
+  },
+  {
+   "lap": 55,
+   "driver": "max_verstappen",
+   "win_pit": 0.15062,
+   "win_stay": 0.53791,
+   "se": 0.0015765875551329205
+  },
+  {
+   "lap": 55,
+   "driver": "hamilton",
+   "win_pit": 0.22233,
+   "win_stay": 0.5026,
+   "se": 0.0015811174529426965
+  },
+  {
+   "lap": 56,
+   "driver": "max_verstappen",
+   "win_pit": 0.03612,
+   "win_stay": 0.51124,
+   "se": 0.001580739265027601
+  },
+  {
+   "lap": 56,
+   "driver": "hamilton",
+   "win_pit": 0.01673,
+   "win_stay": 0.58462,
+   "se": 0.0015583306953275355
+  },
+  {
+   "lap": 57,
+   "driver": "max_verstappen",
+   "win_pit": 0.04207,
+   "win_stay": 0.414,
+   "se": 0.0015575750383207867
+  },
+  {
+   "lap": 57,
+   "driver": "hamilton",
+   "win_pit": 0.02055,
+   "win_stay": 0.7605,
+   "se": 0.0013495916048938657
+  }
+ ],
+ "seconds": 560
+}

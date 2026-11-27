@@ -1,0 +1,81 @@
+race_id,driver,abbreviation,team,grid,finish,laps,status,classified
+2021_19,hamilton,HAM,mercedes,10.0,1.0,71.0,Finished,True
+2021_19,max_verstappen,VER,red_bull,2.0,2.0,71.0,Finished,True
+2021_19,bottas,BOT,mercedes,1.0,3.0,71.0,Finished,True
+2021_19,perez,PER,red_bull,4.0,4.0,71.0,Finished,True
+2021_19,leclerc,LEC,ferrari,6.0,5.0,71.0,Finished,True
+2021_19,sainz,SAI,ferrari,3.0,6.0,71.0,Finished,True
+2021_19,gasly,GAS,alphatauri,7.0,7.0,70.0,+1 Lap,True
+2021_19,ocon,OCO,alpine,8.0,8.0,70.0,+1 Lap,True
+2021_19,alonso,ALO,alpine,12.0,9.0,70.0,+1 Lap,True
+2021_19,norris,NOR,mclaren,5.0,10.0,70.0,+1 Lap,True
+2021_19,vettel,VET,aston_martin,9.0,11.0,70.0,+1 Lap,True
+2021_19,raikkonen,RAI,alfa,0.0,12.0,70.0,+1 Lap,True
+2021_19,russell,RUS,williams,17.0,13.0,70.0,+1 Lap,True
+2021_19,giovinazzi,GIO,alfa,13.0,14.0,70.0,+1 Lap,True
+2021_19,tsunoda,TSU,alphatauri,15.0,15.0,70.0,+1 Lap,True
+2021_19,latifi,LAT,williams,16.0,16.0,70.0,+1 Lap,True
+2021_19,mazepin,MAZ,haas,19.0,17.0,69.0,+2 Laps,True
+2021_19,mick_schumacher,MSC,haas,18.0,18.0,69.0,+2 Laps,True
+2021_19,ricciardo,RIC,mclaren,11.0,19.0,49.0,Power loss,False
+2021_19,stroll,STR,aston_martin,14.0,20.0,47.0,Collision damage,False
+2021_20,hamilton,HAM,mercedes,1.0,1.0,57.0,Finished,True
+2021_20,max_verstappen,VER,red_bull,7.0,2.0,57.0,Finished,True
+2021_20,alonso,ALO,alpine,3.0,3.0,57.0,Finished,True
+2021_20,perez,PER,red_bull,11.0,4.0,57.0,Finished,True
+2021_20,ocon,OCO,alpine,9.0,5.0,57.0,Finished,True
+2021_20,stroll,STR,aston_martin,12.0,6.0,57.0,Finished,True
+2021_20,sainz,SAI,ferrari,5.0,7.0,57.0,Finished,True
+2021_20,leclerc,LEC,ferrari,13.0,8.0,57.0,Finished,True
+2021_20,norris,NOR,mclaren,4.0,9.0,56.0,+1 Lap,True
+2021_20,vettel,VET,aston_martin,10.0,10.0,56.0,+1 Lap,True
+2021_20,gasly,GAS,alphatauri,2.0,11.0,56.0,+1 Lap,True
+2021_20,ricciardo,RIC,mclaren,14.0,12.0,56.0,+1 Lap,True
+2021_20,tsunoda,TSU,alphatauri,8.0,13.0,56.0,+1 Lap,True
+2021_20,raikkonen,RAI,alfa,16.0,14.0,56.0,+1 Lap,True
+2021_20,giovinazzi,GIO,alfa,18.0,15.0,56.0,+1 Lap,True
+2021_20,mick_schumacher,MSC,haas,19.0,16.0,56.0,+1 Lap,True
+2021_20,russell,RUS,williams,15.0,17.0,55.0,+2 Laps,True
+2021_20,mazepin,MAZ,haas,20.0,18.0,55.0,+2 Laps,True
+2021_20,latifi,LAT,williams,17.0,19.0,50.0,Puncture,False
+2021_20,bottas,BOT,mercedes,6.0,20.0,48.0,Damage,False
+2021_21,hamilton,HAM,mercedes,1.0,1.0,50.0,Finished,True
+2021_21,max_verstappen,VER,red_bull,3.0,2.0,50.0,Finished,True
+2021_21,bottas,BOT,mercedes,2.0,3.0,50.0,Finished,True
+2021_21,ocon,OCO,alpine,9.0,4.0,50.0,Finished,True
+2021_21,ricciardo,RIC,mclaren,11.0,5.0,50.0,Finished,True
+2021_21,gasly,GAS,alphatauri,6.0,6.0,50.0,Finished,True
+2021_21,leclerc,LEC,ferrari,4.0,7.0,50.0,Finished,True
+2021_21,sainz,SAI,ferrari,15.0,8.0,50.0,Finished,True
+2021_21,giovinazzi,GIO,alfa,10.0,9.0,50.0,Finished,True
+2021_21,norris,NOR,mclaren,7.0,10.0,50.0,Finished,True
+2021_21,stroll,STR,aston_martin,18.0,11.0,50.0,Finished,True
+2021_21,latifi,LAT,williams,16.0,12.0,50.0,Finished,True
+2021_21,alonso,ALO,alpine,13.0,13.0,49.0,+1 Lap,True
+2021_21,tsunoda,TSU,alphatauri,8.0,14.0,49.0,+1 Lap,True
+2021_21,raikkonen,RAI,alfa,12.0,15.0,49.0,+1 Lap,True
+2021_21,vettel,VET,aston_martin,17.0,16.0,44.0,Collision damage,False
+2021_21,perez,PER,red_bull,5.0,17.0,14.0,Collision,False
+2021_21,mazepin,MAZ,haas,20.0,18.0,14.0,Collision,False
+2021_21,russell,RUS,williams,14.0,19.0,14.0,Collision,False
+2021_21,mick_schumacher,MSC,haas,19.0,20.0,8.0,Accident,False
+2021_22,max_verstappen,VER,red_bull,1.0,1.0,58.0,Finished,True
+2021_22,hamilton,HAM,mercedes,2.0,2.0,58.0,Finished,True
+2021_22,sainz,SAI,ferrari,5.0,3.0,58.0,Finished,True
+2021_22,tsunoda,TSU,alphatauri,8.0,4.0,58.0,Finished,True
+2021_22,gasly,GAS,alphatauri,12.0,5.0,58.0,Finished,True
+2021_22,bottas,BOT,mercedes,6.0,6.0,58.0,Finished,True
+2021_22,norris,NOR,mclaren,3.0,7.0,58.0,Finished,True
+2021_22,alonso,ALO,alpine,11.0,8.0,58.0,Finished,True
+2021_22,ocon,OCO,alpine,9.0,9.0,58.0,Finished,True
+2021_22,leclerc,LEC,ferrari,7.0,10.0,58.0,Finished,True
+2021_22,vettel,VET,aston_martin,15.0,11.0,58.0,Finished,True
+2021_22,ricciardo,RIC,mclaren,10.0,12.0,57.0,+1 Lap,True
+2021_22,stroll,STR,aston_martin,13.0,13.0,57.0,+1 Lap,True
+2021_22,mick_schumacher,MSC,haas,19.0,14.0,57.0,+1 Lap,True
+2021_22,perez,PER,red_bull,4.0,15.0,55.0,Engine,True
+2021_22,latifi,LAT,williams,16.0,16.0,50.0,Accident,False
+2021_22,giovinazzi,GIO,alfa,14.0,17.0,33.0,Gearbox,False
+2021_22,russell,RUS,williams,17.0,18.0,26.0,Gearbox,False
+2021_22,raikkonen,RAI,alfa,18.0,19.0,25.0,Brakes,False
+2021_22,mazepin,MAZ,haas,20.0,20.0,0.0,Illness,False

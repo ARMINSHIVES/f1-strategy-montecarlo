@@ -1,0 +1,250 @@
+{
+ "n": 5000,
+ "seconds": 291,
+ "races": 171,
+ "seasons": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "rows": 512,
+ "summary": [
+  {
+   "checkpoint": 0.25,
+   "method": "sim",
+   "spearman": 0.7479,
+   "mae": 2.5769,
+   "winner": 0.6608,
+   "races": 171
+  },
+  {
+   "checkpoint": 0.25,
+   "method": "running",
+   "spearman": 0.7184,
+   "mae": 2.7756,
+   "winner": 0.6082,
+   "races": 171
+  },
+  {
+   "checkpoint": 0.25,
+   "method": "one_stop",
+   "spearman": 0.7064,
+   "mae": 2.8604,
+   "winner": 0.5848,
+   "races": 171
+  },
+  {
+   "checkpoint": 0.25,
+   "method": "grid",
+   "spearman": 0.6692,
+   "mae": 3.0899,
+   "winner": 0.5673,
+   "races": 171
+  },
+  {
+   "checkpoint": 0.5,
+   "method": "sim",
+   "spearman": 0.8157,
+   "mae": 2.0226,
+   "winner": 0.7544,
+   "races": 171
+  },
+  {
+   "checkpoint": 0.5,
+   "method": "running",
+   "spearman": 0.7999,
+   "mae": 2.1959,
+   "winner": 0.7193,
+   "races": 171
+  },
+  {
+   "checkpoint": 0.5,
+   "method": "one_stop",
+   "spearman": 0.8056,
+   "mae": 2.1062,
+   "winner": 0.7719,
+   "races": 171
+  },
+  {
+   "checkpoint": 0.5,
+   "method": "grid",
+   "spearman": 0.694,
+   "mae": 2.8817,
+   "winner": 0.5965,
+   "races": 171
+  },
+  {
+   "checkpoint": 0.75,
+   "method": "sim",
+   "spearman": 0.8802,
+   "mae": 1.3681,
+   "winner": 0.8176,
+   "races": 170
+  },
+  {
+   "checkpoint": 0.75,
+   "method": "running",
+   "spearman": 0.8753,
+   "mae": 1.418,
+   "winner": 0.7941,
+   "races": 170
+  },
+  {
+   "checkpoint": 0.75,
+   "method": "one_stop",
+   "spearman": 0.8779,
+   "mae": 1.3845,
+   "winner": 0.8059,
+   "races": 170
+  },
+  {
+   "checkpoint": 0.75,
+   "method": "grid",
+   "spearman": 0.7176,
+   "mae": 2.6626,
+   "winner": 0.6,
+   "races": 170
+  }
+ ],
+ "sim_brier": {
+  "0.25": 0.5289,
+  "0.5": 0.4296,
+  "0.75": 0.3066
+ },
+ "sim_logloss": {
+  "0.25": 1.0964,
+  "0.5": 0.8557,
+  "0.75": 0.5716
+ },
+ "calibration": {
+  "win": [
+   {
+    "b": 0,
+    "pred": 0.0061,
+    "obs": 0.0031,
+    "count": 8260
+   },
+   {
+    "b": 1,
+    "pred": 0.1457,
+    "obs": 0.0914,
+    "count": 383
+   },
+   {
+    "b": 2,
+    "pred": 0.2444,
+    "obs": 0.1825,
+    "count": 252
+   },
+   {
+    "b": 3,
+    "pred": 0.3516,
+    "obs": 0.3704,
+    "count": 135
+   },
+   {
+    "b": 4,
+    "pred": 0.4425,
+    "obs": 0.5385,
+    "count": 117
+   },
+   {
+    "b": 5,
+    "pred": 0.5486,
+    "obs": 0.7282,
+    "count": 103
+   },
+   {
+    "b": 6,
+    "pred": 0.6495,
+    "obs": 0.8416,
+    "count": 101
+   },
+   {
+    "b": 7,
+    "pred": 0.7535,
+    "obs": 0.8553,
+    "count": 76
+   },
+   {
+    "b": 8,
+    "pred": 0.8433,
+    "obs": 0.8667,
+    "count": 60
+   },
+   {
+    "b": 9,
+    "pred": 0.9222,
+    "obs": 0.9375,
+    "count": 16
+   }
+  ],
+  "podium": [
+   {
+    "b": 0,
+    "pred": 0.0099,
+    "obs": 0.0088,
+    "count": 6828
+   },
+   {
+    "b": 1,
+    "pred": 0.145,
+    "obs": 0.0809,
+    "count": 445
+   },
+   {
+    "b": 2,
+    "pred": 0.2481,
+    "obs": 0.2172,
+    "count": 290
+   },
+   {
+    "b": 3,
+    "pred": 0.3533,
+    "obs": 0.3408,
+    "count": 223
+   },
+   {
+    "b": 4,
+    "pred": 0.4457,
+    "obs": 0.4873,
+    "count": 197
+   },
+   {
+    "b": 5,
+    "pred": 0.5488,
+    "obs": 0.5864,
+    "count": 220
+   },
+   {
+    "b": 6,
+    "pred": 0.6513,
+    "obs": 0.7114,
+    "count": 246
+   },
+   {
+    "b": 7,
+    "pred": 0.7547,
+    "obs": 0.7734,
+    "count": 331
+   },
+   {
+    "b": 8,
+    "pred": 0.8494,
+    "obs": 0.887,
+    "count": 478
+   },
+   {
+    "b": 9,
+    "pred": 0.9343,
+    "obs": 0.902,
+    "count": 245
+   }
+  ]
+ }
+}
